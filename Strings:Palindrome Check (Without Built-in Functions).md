@@ -13,8 +13,13 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+<img width="826" height="266" alt="image" src="https://github.com/user-attachments/assets/aee54f5f-9c76-4bac-a933-bd19cea088eb" />
+
 
 ## Output
 
+<img width="857" height="267" alt="image" src="https://github.com/user-attachments/assets/2414f911-fbc8-4a1c-b97e-9de6c0ade02c" />
+
 ## Result
+
+Expected output is achieved
